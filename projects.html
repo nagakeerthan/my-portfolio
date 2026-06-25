@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | Naga Keerthan</title>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',sans-serif;}
+    body{background:linear-gradient(135deg,#0f172a,#111827,#1e293b);color:#e2e8f0;min-height:100vh;}
+    header{
+      background:rgba(17,24,39,0.95);
+      padding:18px 0;
+      position:sticky;
+      top:0;
+      z-index:1000;
+      box-shadow:0 4px 20px rgba(0,0,0,0.25);
+      backdrop-filter: blur(8px);
+    }
+    .navbar{
+      width:90%;
+      max-width:1200px;
+      margin:auto;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+    }
+    .logo{font-size:1.6rem;font-weight:700;color:#38bdf8;}
+    .nav-links{list-style:none;display:flex;gap:24px;flex-wrap:wrap;}
+    .nav-links a{text-decoration:none;color:#cbd5e1;font-weight:500;transition:0.3s;}
+    .nav-links a:hover,.nav-links a.active{color:#38bdf8;}
+
+    .page-section{
+      width:90%;
+      max-width:1200px;
+      margin:auto;
+      padding:80px 0;
+    }
+
+    .section-header{
+      text-align:center;
+      margin-bottom:50px;
+    }
+
+    .section-header h1{
+      font-size:2.6rem;
+      color:#f8fafc;
+      margin-bottom:12px;
+    }
+
+    .section-header p{
+      color:#94a3b8;
+      max-width:720px;
+      margin:auto;
+      line-height:1.8;
+    }
+
+    .projects-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+      gap:24px;
+    }
+
+    .project-card{
+      background:rgba(17,24,39,0.9);
+      border:1px solid rgba(255,255,255,0.06);
+      padding:28px;
+      border-radius:20px;
+      transition:0.3s;
+      box-shadow:0 10px 25px rgba(0,0,0,0.2);
+    }
+
+    .project-card:hover{
+      transform:translateY(-5px);
+      border-color:rgba(56,189,248,0.35);
+    }
+
+    .project-card h2{
+      color:#38bdf8;
+      margin-bottom:14px;
+    }
+
+    .project-card p{
+      color:#cbd5e1;
+      line-height:1.8;
+    }
+
+    .project-tags{
+      display:flex;
+      gap:10px;
+      flex-wrap:wrap;
+      margin-top:18px;
+    }
+
+    .project-tags span{
+      background:rgba(56,189,248,0.12);
+      color:#38bdf8;
+      padding:8px 12px;
+      border-radius:20px;
+      font-size:0.9rem;
+    }
+
+    footer{
+      text-align:center;
+      padding:20px;
+      background:#111827;
+      color:#94a3b8;
+      margin-top:20px;
+    }
+
+    @media(max-width:768px){
+      .navbar{flex-direction:column;gap:14px;}
+      .nav-links{justify-content:center;}
+      .section-header h1{font-size:2.1rem;}
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <nav class="navbar">
+      <div class="logo">Naga Keerthan</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="projects.html" class="active">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="page-section">
+    <div class="section-header">
+      <h1>My Projects</h1>
+      <p>These projects reflect my interest in data analytics, reporting, finance-related problem solving, and practical project development.</p>
+    </div>
+
+    <div class="projects-grid">
+      <div class="project-card">
+        <h2>E-Commerce Sales Dashboard</h2>
+        <p>
+          Built an interactive Power BI dashboard to analyze sales performance, order trends, category-wise profit, and key business metrics for improved decision-making.
+        </p>
+        <div class="project-tags">
+          <span>Power BI</span>
+          <span>Dashboard</span>
+          <span>Excel</span>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <h2>SpendShield</h2>
+        <p>
+          SpendShield is a finance-focused project designed to help users monitor spending, track savings, and improve financial discipline through digital tools and expense analysis.
+        </p>
+        <div class="project-tags">
+          <span>Finance</span>
+          <span>Expense Tracking</span>
+          <span>Project</span>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <h2>Data Analysis Project</h2>
+        <p>
+          Worked on cleaning raw datasets, performing exploratory data analysis, and generating insights using Python and SQL to understand patterns and support analytical conclusions.
+        </p>
+        <div class="project-tags">
+          <span>Python</span>
+          <span>SQL</span>
+          <span>EDA</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Naga Keerthan | Portfolio</p>
+  </footer>
+
+</body>
+</html>
